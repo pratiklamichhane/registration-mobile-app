@@ -1,0 +1,95 @@
+<resources>
+    <string name="app_name">Student Registration</string>
+    <string name="form_title">Student Registration Form</string>
+    <string name="form_subtitle">Complete the profile, choose your preferences, and review the summary below.</string>
+    <string name="completion_status_default">Form completion: 0%%</string>
+    <string name="completion_status">Form completion: %1$d%%</string>
+    <string name="content_description_app_logo">Student registration app icon</string>
+    <string name="content_description_student_info">Student section icon</string>
+
+    <string name="personal_details_title">Personal Details</string>
+    <string name="personal_details_subtitle">Enter the basic information required for registration.</string>
+    <string name="academic_title">Academic Preferences</string>
+    <string name="academic_subtitle">Choose your department, year, city, gender, and interests.</string>
+    <string name="profile_title">Study Profile</string>
+
+    <string name="full_name_label">Full Name</string>
+    <string name="full_name_hint">Enter full name</string>
+    <string name="email_label">Email Address</string>
+    <string name="email_hint">Enter email address</string>
+    <string name="phone_label">Phone Number</string>
+    <string name="phone_hint">10-digit mobile number</string>
+    <string name="student_id_label">Student ID</string>
+    <string name="student_id_hint">Ex: STU24017</string>
+    <string name="dob_label">Date of Birth</string>
+    <string name="dob_hint">Tap to select your date of birth</string>
+    <string name="address_label">Address</string>
+    <string name="address_hint">Enter present address</string>
+
+    <string name="department_label">Department</string>
+    <string name="year_label">Year</string>
+    <string name="city_label">City</string>
+    <string name="city_hint">Start typing your city</string>
+    <string name="gender_label">Gender</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="gender_other">Other</string>
+
+    <string name="hobbies_label">Hobbies</string>
+    <string name="hobby_coding">Coding</string>
+    <string name="hobby_sports">Sports</string>
+    <string name="hobby_music">Music</string>
+    <string name="hobby_reading">Reading</string>
+
+    <string name="facilities_title">Facilities</string>
+    <string name="hostel_label">Hostel Required</string>
+    <string name="bus_toggle_on">Bus Pass On</string>
+    <string name="bus_toggle_off">Bus Pass Off</string>
+    <string name="facility_status_default">Hostel: No | Transport: Off</string>
+    <string name="facility_status">Hostel: %1$s | Transport: %2$s</string>
+    <string name="hostel_yes">Yes</string>
+    <string name="hostel_no">No</string>
+    <string name="transport_on">On</string>
+    <string name="transport_off">Off</string>
+
+    <string name="study_hours_default">Preferred study hours: 4 hrs/day</string>
+    <string name="study_hours_value">Preferred study hours: %1$d hrs/day</string>
+    <string name="confidence_default">Confidence level: 3.0 / 5</string>
+    <string name="confidence_value">Confidence level: %1$.1f / 5</string>
+
+    <string name="selection_error">Select a department, year, gender, and at least one hobby.</string>
+    <string name="register_button">Register Student</string>
+    <string name="reset_button_description">Reset form</string>
+
+    <string name="summary_title">Registration Summary</string>
+    <string name="summary_subtitle">Submitted details appear here after successful validation.</string>
+    <string name="summary_field">Field</string>
+    <string name="summary_value">Value</string>
+    <string name="summary_name">Name</string>
+    <string name="summary_email">Email</string>
+    <string name="summary_phone">Phone</string>
+    <string name="summary_student_id">Student ID</string>
+    <string name="summary_dob">Date of Birth</string>
+    <string name="summary_department">Department</string>
+    <string name="summary_year">Year</string>
+    <string name="summary_city">City</string>
+    <string name="summary_gender">Gender</string>
+    <string name="summary_hobbies">Hobbies</string>
+    <string name="summary_hostel">Hostel</string>
+    <string name="summary_transport">Transport</string>
+    <string name="summary_study_hours">Study Hours</string>
+    <string name="summary_confidence">Confidence</string>
+    <string name="summary_address">Address</string>
+
+    <string name="error_name">Enter a valid full name.</string>
+    <string name="error_email">Enter a valid email address.</string>
+    <string name="error_phone">Enter a valid 10-digit phone number.</string>
+    <string name="error_student_id">Student ID must be at least 5 characters.</string>
+    <string name="error_dob">Select your date of birth.</string>
+    <string name="error_city">Enter your city.</string>
+    <string name="error_address">Address cannot be empty.</string>
+    <string name="error_fix_form">Fix the highlighted fields and try again.</string>
+
+    <string name="registration_success">Student registered successfully.</string>
+    <string name="form_reset_message">Form reset.</string>
+</resources>

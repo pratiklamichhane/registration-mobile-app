@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="department_entries">
+        <item>Select Department</item>
+        <item>Computer Science</item>
+        <item>Electronics</item>
+        <item>Mechanical</item>
+        <item>Civil</item>
+        <item>Business Studies</item>
+    </string-array>
+
+    <string-array name="year_entries">
+        <item>Select Year</item>
+        <item>First Year</item>
+        <item>Second Year</item>
+        <item>Third Year</item>
+        <item>Fourth Year</item>
+    </string-array>
+
+    <string-array name="city_entries">
+        <item>Kathmandu</item>
+        <item>Pokhara</item>
+        <item>Lalitpur</item>
+        <item>Bhaktapur</item>
+        <item>Biratnagar</item>
+        <item>Butwal</item>
+        <item>Chitwan</item>
+    </string-array>
+</resources>
